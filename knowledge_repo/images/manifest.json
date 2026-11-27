@@ -1,0 +1,674 @@
+{
+  "school": "Keystone International School, Hyderabad",
+  "website": "https://www.keystoneeducation.in/",
+  "total_images": 74,
+  "total_bytes": 19152197,
+  "images": [
+    {
+      "ok": true,
+      "category": "branding",
+      "filename": "keystone_favicon.png",
+      "relative_path": "knowledge_repo/images/branding/keystone_favicon.png",
+      "description": "Keystone International School Favicon / Emblem",
+      "source_url": "https://static.wixstatic.com/media/7567e7_856ad60212f245558a17959ba9c357f4~mv2.png/v1/fit/w_256,h_256,al_c/7567e7_856ad60212f245558a17959ba9c357f4~mv2.png",
+      "bytes": 34251
+    },
+    {
+      "ok": true,
+      "category": "branding",
+      "filename": "keystone_logo_dark.png",
+      "relative_path": "knowledge_repo/images/branding/keystone_logo_dark.png",
+      "description": "Keystone International School Official Dark Logo",
+      "source_url": "https://static.wixstatic.com/media/2139b1_4de88a210147499490346ca0b9036e8f~mv2.png/v1/fit/w_640,h_220,al_c/2139b1_4de88a210147499490346ca0b9036e8f~mv2.png",
+      "bytes": 60594
+    },
+    {
+      "ok": true,
+      "category": "branding",
+      "filename": "keystone_logo_white.png",
+      "relative_path": "knowledge_repo/images/branding/keystone_logo_white.png",
+      "description": "Keystone International School Official White Logo",
+      "source_url": "https://static.wixstatic.com/media/2139b1_338ebffe3bef4fc0822e47e0d8c43a09~mv2.png/v1/fit/w_640,h_220,al_c/2139b1_338ebffe3bef4fc0822e47e0d8c43a09~mv2.png",
+      "bytes": 57381
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "cambridge_assessment_logo.png",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/cambridge_assessment_logo.png",
+      "description": "Cambridge Assessment International Education (CAIE) Logo",
+      "source_url": "https://static.wixstatic.com/media/f02d5f_93ac398a91b44abd8988212056354e65~mv2.png/v1/fit/w_420,h_420,al_c/f02d5f_93ac398a91b44abd8988212056354e65~mv2.png",
+      "bytes": 24701
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "cambridge_international_badge.png",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/cambridge_international_badge.png",
+      "description": "Cambridge International School Badge",
+      "source_url": "https://static.wixstatic.com/media/2139b1_9355fdf4ae754521b61ba17672f0a8c2~mv2.png/v1/fit/w_420,h_420,al_c/2139b1_9355fdf4ae754521b61ba17672f0a8c2~mv2.png",
+      "bytes": 40305
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "ib_world_school_logo.png",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/ib_world_school_logo.png",
+      "description": "IB World School (IBDP) Logo",
+      "source_url": "https://static.wixstatic.com/media/d988c7_2835ddc352d04fd495aa1c64a5734429~mv2.png/v1/fit/w_420,h_420,al_c/d988c7_2835ddc352d04fd495aa1c64a5734429~mv2.png",
+      "bytes": 70092
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "cis_accredited_logo.png",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/cis_accredited_logo.png",
+      "description": "Council of International Schools (CIS) Accredited Logo",
+      "source_url": "https://static.wixstatic.com/media/c21919_529a121eb72b4efa9860e1ba824d0a18~mv2.png/v1/fit/w_420,h_420,al_c/c21919_529a121eb72b4efa9860e1ba824d0a18~mv2.png",
+      "bytes": 9533
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "neasc_logo.jpg",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/neasc_logo.jpg",
+      "description": "NEASC Accreditation Logo",
+      "source_url": "https://static.wixstatic.com/media/c21919_659c034dbd574362aae3fe95f63994a3~mv2.jpg/v1/fit/w_420,h_420,al_c/c21919_659c034dbd574362aae3fe95f63994a3~mv2.jpg",
+      "bytes": 28603
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "earcos_logo.jpg",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/earcos_logo.jpg",
+      "description": "EARCOS Member Logo",
+      "source_url": "https://static.wixstatic.com/media/c21919_3493e65f3551400fbf9ffe9a1b1bed81~mv2.jpg/v1/fit/w_420,h_420,al_c/c21919_3493e65f3551400fbf9ffe9a1b1bed81~mv2.jpg",
+      "bytes": 21878
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "ecis_logo.jpg",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/ecis_logo.jpg",
+      "description": "ECIS Member Logo",
+      "source_url": "https://static.wixstatic.com/media/c21919_331e69b353d9447389721e7c6d008c50~mv2.jpg/v1/fit/w_420,h_420,al_c/c21919_331e69b353d9447389721e7c6d008c50~mv2.jpg",
+      "bytes": 67804
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "absa_logo.png",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/absa_logo.png",
+      "description": "ABSA Affiliation Logo",
+      "source_url": "https://static.wixstatic.com/media/c21919_d6a8e10a52f34ac692126d83f954a076~mv2.png/v1/fit/w_420,h_420,al_c/c21919_d6a8e10a52f34ac692126d83f954a076~mv2.png",
+      "bytes": 25724
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "igbc_platinum_logo.png",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/igbc_platinum_logo.png",
+      "description": "IGBC Platinum-Rated Green School Logo",
+      "source_url": "https://static.wixstatic.com/media/f02d5f_a9e7e013b3084dfb8c3b009d14c54ce5~mv2.png/v1/fit/w_420,h_420,al_c/f02d5f_a9e7e013b3084dfb8c3b009d14c54ce5~mv2.png",
+      "bytes": 64235
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "igbc_green_school_badge.png",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/igbc_green_school_badge.png",
+      "description": "IGBC Green School Badge",
+      "source_url": "https://static.wixstatic.com/media/2139b1_15a615f884a04c34b4ac92f136a8c08e~mv2.png/v1/fit/w_420,h_420,al_c/2139b1_15a615f884a04c34b4ac92f136a8c08e~mv2.png",
+      "bytes": 228637
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "idealoom_official_logo.png",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/idealoom_official_logo.png",
+      "description": "Idea Loom Project-Based Learning Official Logo",
+      "source_url": "https://static.wixstatic.com/media/d988c7_349f54a6afbd4852bdbfa2ec0d431a85~mv2.png/v1/fit/w_480,h_420,al_c/d988c7_349f54a6afbd4852bdbfa2ec0d431a85~mv2.png",
+      "bytes": 155280
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "tass_sustainable_schools_logo.png",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/tass_sustainable_schools_logo.png",
+      "description": "The Alliance for Sustainable Schools (TASS) Logo",
+      "source_url": "https://static.wixstatic.com/media/f02d5f_85bfb12127e24922bb524b6d1f0657bd~mv2.png/v1/fit/w_420,h_420,al_c/f02d5f_85bfb12127e24922bb524b6d1f0657bd~mv2.png",
+      "bytes": 25867
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "earth_warriors_logo.png",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/earth_warriors_logo.png",
+      "description": "Earth Warriors Sustainability Partner Logo",
+      "source_url": "https://static.wixstatic.com/media/2139b1_b54e44994d814899b963958869dc0918~mv2.png/v1/fit/w_420,h_420,al_c/2139b1_b54e44994d814899b963958869dc0918~mv2.png",
+      "bytes": 96200
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "acic_cbit_logo.png",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/acic_cbit_logo.png",
+      "description": "ACIC-CBIT Innovation Partner Logo",
+      "source_url": "https://static.wixstatic.com/media/2139b1_77d46c68e4cc498f880ac49183e93398~mv2.png/v1/fit/w_420,h_420,al_c/2139b1_77d46c68e4cc498f880ac49183e93398~mv2.png",
+      "bytes": 96945
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "bala_vikasa_csrb_logo.png",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/bala_vikasa_csrb_logo.png",
+      "description": "Bala Vikasa CSRB Community Partner Logo",
+      "source_url": "https://static.wixstatic.com/media/d988c7_4052056ce6ad4452affa0fdc8be4940c~mv2.png/v1/fit/w_420,h_420,al_c/d988c7_4052056ce6ad4452affa0fdc8be4940c~mv2.png",
+      "bytes": 29081
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "kba_basketball_academy_logo.png",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/kba_basketball_academy_logo.png",
+      "description": "Keystone Basketball Academy (KBA) Official Logo",
+      "source_url": "https://static.wixstatic.com/media/f02d5f_ef28fadc570545ddbc80deaebdfef3b3~mv2.png/v1/fit/w_420,h_420,al_c/f02d5f_ef28fadc570545ddbc80deaebdfef3b3~mv2.png",
+      "bytes": 29572
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "kfa_football_academy_logo.png",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/kfa_football_academy_logo.png",
+      "description": "Keystone Football Academy (KFA) Official Logo",
+      "source_url": "https://static.wixstatic.com/media/f02d5f_987ca948865c4a1d913e18681009024e~mv2.png/v1/fit/w_420,h_420,al_c/f02d5f_987ca948865c4a1d913e18681009024e~mv2.png",
+      "bytes": 26109
+    },
+    {
+      "ok": true,
+      "category": "accreditations_and_partners",
+      "filename": "accreditation_seal_footer.png",
+      "relative_path": "knowledge_repo/images/accreditations_and_partners/accreditation_seal_footer.png",
+      "description": "Institutional Accreditation Footer Seal",
+      "source_url": "https://static.wixstatic.com/media/c21919_365a71a355d64c9fa76d105dac7e1566~mv2.png/v1/fit/w_420,h_420,al_c/c21919_365a71a355d64c9fa76d105dac7e1566~mv2.png",
+      "bytes": 7488
+    },
+    {
+      "ok": true,
+      "category": "campus",
+      "filename": "campus_aerial_igbc_platinum.jpg",
+      "relative_path": "knowledge_repo/images/campus/campus_aerial_igbc_platinum.jpg",
+      "description": "IGBC Platinum-Rated Green Campus Aerial View",
+      "source_url": "https://static.wixstatic.com/media/2139b1_8555dfb9407e43ce9101708264ea8658~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/2139b1_8555dfb9407e43ce9101708264ea8658~mv2.jpg",
+      "bytes": 441988
+    },
+    {
+      "ok": true,
+      "category": "campus",
+      "filename": "campus_urban_financial_district.png",
+      "relative_path": "knowledge_repo/images/campus/campus_urban_financial_district.png",
+      "description": "Keystone Urban Campus in Financial District, Hyderabad",
+      "source_url": "https://static.wixstatic.com/media/3496bb_e08b16b36d6b43b9a0872c13868366a6~mv2.png/v1/fill/w_1200,h_750,al_c,q_88/3496bb_e08b16b36d6b43b9a0872c13868366a6~mv2.png",
+      "bytes": 2294695
+    },
+    {
+      "ok": true,
+      "category": "campus",
+      "filename": "campus_open_learning_studio.jpg",
+      "relative_path": "knowledge_repo/images/campus/campus_open_learning_studio.jpg",
+      "description": "Open Learning Studio & Flexible Spaces",
+      "source_url": "https://static.wixstatic.com/media/3496bb_244b037d7f2c4d46a3465a0820dd0a60~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/3496bb_244b037d7f2c4d46a3465a0820dd0a60~mv2.jpg",
+      "bytes": 203349
+    },
+    {
+      "ok": true,
+      "category": "campus",
+      "filename": "classroom_innovative_learning.jpg",
+      "relative_path": "knowledge_repo/images/campus/classroom_innovative_learning.jpg",
+      "description": "Students Learning in Innovative Classroom",
+      "source_url": "https://static.wixstatic.com/media/8045f7_fc922f30159440da98340308061295a7~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/8045f7_fc922f30159440da98340308061295a7~mv2.jpg",
+      "bytes": 113028
+    },
+    {
+      "ok": true,
+      "category": "campus",
+      "filename": "about_keystone_banner.jpg",
+      "relative_path": "knowledge_repo/images/campus/about_keystone_banner.jpg",
+      "description": "Keystone International School Official Page Banner",
+      "source_url": "https://static.wixstatic.com/media/d988c7_e2ce25a44e254139a37cc4dea7e91c79~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/d988c7_e2ce25a44e254139a37cc4dea7e91c79~mv2.jpg",
+      "bytes": 274021
+    },
+    {
+      "ok": true,
+      "category": "campus",
+      "filename": "admissions_campus_experience.jpg",
+      "relative_path": "knowledge_repo/images/campus/admissions_campus_experience.jpg",
+      "description": "Book a Keystone Experience / Admissions Tour",
+      "source_url": "https://static.wixstatic.com/media/3496bb_595502537c7b411ebfc1f92e06d35055~mv2.jpeg/v1/fill/w_1200,h_750,al_c,q_88/3496bb_595502537c7b411ebfc1f92e06d35055~mv2.jpeg",
+      "bytes": 155765
+    },
+    {
+      "ok": true,
+      "category": "campus",
+      "filename": "faculty_and_educators_team.png",
+      "relative_path": "knowledge_repo/images/campus/faculty_and_educators_team.png",
+      "description": "Keystone Educators, Mentors & PD Center Team",
+      "source_url": "https://static.wixstatic.com/media/3496bb_6014e47c779f498db095902a65b76132~mv2.png/v1/fill/w_1200,h_750,al_c,q_88/3496bb_6014e47c779f498db095902a65b76132~mv2.png",
+      "bytes": 2554033
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "stage_01_early_years_atelier.jpg",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/stage_01_early_years_atelier.jpg",
+      "description": "Early Years Programme (KEYP / Keystone Atelier - Reggio Emilia)",
+      "source_url": "https://static.wixstatic.com/media/2139b1_7538ca35893e4209957f81726344434b~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/2139b1_7538ca35893e4209957f81726344434b~mv2.jpg",
+      "bytes": 235129
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "stage_01_early_years_home.webp",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/stage_01_early_years_home.webp",
+      "description": "Early Years Program Play & Inquiry Showcase",
+      "source_url": "https://static.wixstatic.com/media/d988c7_3e6a4a0ec7fa4592a3f0d7e26f5bf1f6~mv2.webp/v1/fill/w_1200,h_750,al_c,q_88/d988c7_3e6a4a0ec7fa4592a3f0d7e26f5bf1f6~mv2.webp",
+      "bytes": 64992
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "stage_02_primary_school_kpyp.jpg",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/stage_02_primary_school_kpyp.jpg",
+      "description": "Primary School Programme (KPYP · Grades 1–5)",
+      "source_url": "https://static.wixstatic.com/media/2139b1_77ebc32bbc44492c86cce5c08bd48fff~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/2139b1_77ebc32bbc44492c86cce5c08bd48fff~mv2.jpg",
+      "bytes": 199934
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "stage_02_primary_years_home.jpg",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/stage_02_primary_years_home.jpg",
+      "description": "Primary Years Grades 1–5 Classroom Inquiry",
+      "source_url": "https://static.wixstatic.com/media/ee0a28_24550276d5e44d23bdd7d55b14dc9cbe~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/ee0a28_24550276d5e44d23bdd7d55b14dc9cbe~mv2.jpg",
+      "bytes": 228961
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "stage_03_middle_school_kmyp.jpg",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/stage_03_middle_school_kmyp.jpg",
+      "description": "Middle School Programme (KMYP · Grades 6–8)",
+      "source_url": "https://static.wixstatic.com/media/2139b1_8b28ab20258b45ea961e08cae7011a57~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/2139b1_8b28ab20258b45ea961e08cae7011a57~mv2.jpg",
+      "bytes": 172426
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "stage_03_middle_school_home.jpg",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/stage_03_middle_school_home.jpg",
+      "description": "Middle School Grades 6–8 Collaborative Learning",
+      "source_url": "https://static.wixstatic.com/media/2139b1_795036a898b14cd08126622bced391c1~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/2139b1_795036a898b14cd08126622bced391c1~mv2.jpg",
+      "bytes": 205445
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "stage_04_senior_school_kipp.jpg",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/stage_04_senior_school_kipp.jpg",
+      "description": "KIPP Senior School Programme (Grades 9–12)",
+      "source_url": "https://static.wixstatic.com/media/2139b1_692cbcb1514b46b5b497da503fa1d1c6~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/2139b1_692cbcb1514b46b5b497da503fa1d1c6~mv2.jpg",
+      "bytes": 177425
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "curriculum_cambridge_igcse.jpg",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/curriculum_cambridge_igcse.jpg",
+      "description": "Cambridge IGCSE Students (Grades 9–10)",
+      "source_url": "https://static.wixstatic.com/media/3496bb_29b013616c764235b403d8ab163d5c84~mv2.jpeg/v1/fill/w_1200,h_750,al_c,q_88/3496bb_29b013616c764235b403d8ab163d5c84~mv2.jpeg",
+      "bytes": 196469
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "curriculum_ibdp_diploma.jpg",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/curriculum_ibdp_diploma.jpg",
+      "description": "IB Diploma Programme (IBDP) Students (Grades 11–12)",
+      "source_url": "https://static.wixstatic.com/media/3496bb_3a8813aed6604ced88a1ec7729a083e8~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/3496bb_3a8813aed6604ced88a1ec7729a083e8~mv2.jpg",
+      "bytes": 196537
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "curriculum_cambridge_alevels.jpg",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/curriculum_cambridge_alevels.jpg",
+      "description": "Cambridge AS & A Levels Students (Grades 11–12)",
+      "source_url": "https://static.wixstatic.com/media/3496bb_c38f936b744e4101bfb3cda900160934~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/3496bb_c38f936b744e4101bfb3cda900160934~mv2.jpg",
+      "bytes": 128863
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "curriculum_international_engagement.jpg",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/curriculum_international_engagement.jpg",
+      "description": "Students Engaged in International Curricula",
+      "source_url": "https://static.wixstatic.com/media/2139b1_e1f9db30cba84b6eb99e1d18808c66bc~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/2139b1_e1f9db30cba84b6eb99e1d18808c66bc~mv2.jpg",
+      "bytes": 176706
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "innovation_idealoom_slc.jpg",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/innovation_idealoom_slc.jpg",
+      "description": "Idea Loom Student-Led Conference (SLC) Showcase",
+      "source_url": "https://static.wixstatic.com/media/3496bb_1d83a2849e634588813d60e9be747291~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/3496bb_1d83a2849e634588813d60e9be747291~mv2.jpg",
+      "bytes": 248681
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "innovation_pbl_collaboration.png",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/innovation_pbl_collaboration.png",
+      "description": "Students Collaborating in Project-Based Learning",
+      "source_url": "https://static.wixstatic.com/media/2139b1_adf5e6d553284b009e9ab25f8ebfd64a~mv2.png/v1/fill/w_1200,h_750,al_c,q_88/2139b1_adf5e6d553284b009e9ab25f8ebfd64a~mv2.png",
+      "bytes": 1791028
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "innovation_venture_lab_aic_isb.png",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/innovation_venture_lab_aic_isb.png",
+      "description": "Keystone Venture Lab with AIC–ISB Mentorship",
+      "source_url": "https://static.wixstatic.com/media/3496bb_29d8c92c4fb645a58d030bdc1a75ae15~mv2.png/v1/fill/w_1200,h_750,al_c,q_88/3496bb_29d8c92c4fb645a58d030bdc1a75ae15~mv2.png",
+      "bytes": 982377
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "innovation_becoming_sel.jpg",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/innovation_becoming_sel.jpg",
+      "description": "Becoming — Social-Emotional Learning (SEL) Ecosystem",
+      "source_url": "https://static.wixstatic.com/media/3496bb_f26a73a3ed354a0b854b4c800dbbc3c5~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/3496bb_f26a73a3ed354a0b854b4c800dbbc3c5~mv2.jpg",
+      "bytes": 242064
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "innovation_bibliothon.jpg",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/innovation_bibliothon.jpg",
+      "description": "Keystone Bibliothon Annual Reading & Literature Festival",
+      "source_url": "https://static.wixstatic.com/media/3496bb_5aa258a9024b4355b4b14fcd431898f4~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/3496bb_5aa258a9024b4355b4b14fcd431898f4~mv2.jpg",
+      "bytes": 240845
+    },
+    {
+      "ok": true,
+      "category": "programs_and_innovation",
+      "filename": "innovation_tifr_stem_immersion.jpg",
+      "relative_path": "knowledge_repo/images/programs_and_innovation/innovation_tifr_stem_immersion.jpg",
+      "description": "TIFR STEM Immersion & Real-World Science Exposure",
+      "source_url": "https://static.wixstatic.com/media/3496bb_dcf839a51f2543fc9c878af12d354384~mv2.jpeg/v1/fill/w_1200,h_750,al_c,q_88/3496bb_dcf839a51f2543fc9c878af12d354384~mv2.jpeg",
+      "bytes": 326977
+    },
+    {
+      "ok": true,
+      "category": "pillars_and_badges",
+      "filename": "pillar_idealoom_approach.png",
+      "relative_path": "knowledge_repo/images/pillars_and_badges/pillar_idealoom_approach.png",
+      "description": "Idea Loom Project Approach Pillar Icon",
+      "source_url": "https://static.wixstatic.com/media/c21919_252b91ea588f4a5a8bd596d84e4ca298~mv2.png/v1/fit/w_360,h_360,al_c/c21919_252b91ea588f4a5a8bd596d84e4ca298~mv2.png",
+      "bytes": 103541
+    },
+    {
+      "ok": true,
+      "category": "pillars_and_badges",
+      "filename": "pillar_keystone_curriculum.png",
+      "relative_path": "knowledge_repo/images/pillars_and_badges/pillar_keystone_curriculum.png",
+      "description": "Keystone Curriculum Pillar Icon",
+      "source_url": "https://static.wixstatic.com/media/c21919_52a90285db404a59aa452c653e6d9d84~mv2.png/v1/fit/w_360,h_360,al_c/c21919_52a90285db404a59aa452c653e6d9d84~mv2.png",
+      "bytes": 14347
+    },
+    {
+      "ok": true,
+      "category": "pillars_and_badges",
+      "filename": "pillar_passion_project.png",
+      "relative_path": "knowledge_repo/images/pillars_and_badges/pillar_passion_project.png",
+      "description": "Passion Project Pillar Icon",
+      "source_url": "https://static.wixstatic.com/media/c21919_166920bcd4014161855478a3e7f327d1~mv2.png/v1/fit/w_360,h_360,al_c/c21919_166920bcd4014161855478a3e7f327d1~mv2.png",
+      "bytes": 16095
+    },
+    {
+      "ok": true,
+      "category": "pillars_and_badges",
+      "filename": "pillar_good_eats.png",
+      "relative_path": "knowledge_repo/images/pillars_and_badges/pillar_good_eats.png",
+      "description": "Good Eats Nutrition & Dining Pillar Icon",
+      "source_url": "https://static.wixstatic.com/media/c21919_760336b1e3cc41bfa4c9289f070a8157~mv2.png/v1/fit/w_360,h_360,al_c/c21919_760336b1e3cc41bfa4c9289f070a8157~mv2.png",
+      "bytes": 18467
+    },
+    {
+      "ok": true,
+      "category": "pillars_and_badges",
+      "filename": "pillar_money_matters.png",
+      "relative_path": "knowledge_repo/images/pillars_and_badges/pillar_money_matters.png",
+      "description": "Money Matters (BizLit) Financial Literacy Pillar Icon",
+      "source_url": "https://static.wixstatic.com/media/c21919_7dd60cf36a994a0f8f37251d93d8d365~mv2.png/v1/fit/w_360,h_360,al_c/c21919_7dd60cf36a994a0f8f37251d93d8d365~mv2.png",
+      "bytes": 16349
+    },
+    {
+      "ok": true,
+      "category": "pillars_and_badges",
+      "filename": "pillar_digital_citizenship.png",
+      "relative_path": "knowledge_repo/images/pillars_and_badges/pillar_digital_citizenship.png",
+      "description": "Digital Citizenship Pillar Icon",
+      "source_url": "https://static.wixstatic.com/media/c21919_ada21116bbad471190a25414d4df2e36~mv2.png/v1/fit/w_360,h_360,al_c/c21919_ada21116bbad471190a25414d4df2e36~mv2.png",
+      "bytes": 16550
+    },
+    {
+      "ok": true,
+      "category": "pillars_and_badges",
+      "filename": "pillar_makers_hive.png",
+      "relative_path": "knowledge_repo/images/pillars_and_badges/pillar_makers_hive.png",
+      "description": "Makers Hive Makerspace Pillar Icon",
+      "source_url": "https://static.wixstatic.com/media/c21919_32db0971ab56443aa851f31d1f97407e~mv2.png/v1/fit/w_360,h_360,al_c/c21919_32db0971ab56443aa851f31d1f97407e~mv2.png",
+      "bytes": 17504
+    },
+    {
+      "ok": true,
+      "category": "pillars_and_badges",
+      "filename": "pillar_ultra_learning.png",
+      "relative_path": "knowledge_repo/images/pillars_and_badges/pillar_ultra_learning.png",
+      "description": "Ultra Learning Pillar Icon",
+      "source_url": "https://static.wixstatic.com/media/c21919_4447026a308f4059a4bdc5a7005d7c73~mv2.png/v1/fit/w_360,h_360,al_c/c21919_4447026a308f4059a4bdc5a7005d7c73~mv2.png",
+      "bytes": 15618
+    },
+    {
+      "ok": true,
+      "category": "pillars_and_badges",
+      "filename": "pillar_community_stewardship.png",
+      "relative_path": "knowledge_repo/images/pillars_and_badges/pillar_community_stewardship.png",
+      "description": "Community Stewardship Pillar Icon",
+      "source_url": "https://static.wixstatic.com/media/c21919_8494a27677404d50acce4791ebebcaca~mv2.png/v1/fit/w_360,h_360,al_c/c21919_8494a27677404d50acce4791ebebcaca~mv2.png",
+      "bytes": 13611
+    },
+    {
+      "ok": true,
+      "category": "pillars_and_badges",
+      "filename": "pillar_industry_collaboration.png",
+      "relative_path": "knowledge_repo/images/pillars_and_badges/pillar_industry_collaboration.png",
+      "description": "Industry Collaboration Pillar Icon",
+      "source_url": "https://static.wixstatic.com/media/c21919_a6bfa18d62c64fa9910a728fe18738a1~mv2.png/v1/fit/w_360,h_360,al_c/c21919_a6bfa18d62c64fa9910a728fe18738a1~mv2.png",
+      "bytes": 13510
+    },
+    {
+      "ok": true,
+      "category": "sports",
+      "filename": "kba_fiba_indoor_court.jpg",
+      "relative_path": "knowledge_repo/images/sports/kba_fiba_indoor_court.jpg",
+      "description": "Keystone Basketball Academy — 15,000 sq. ft. AC FIBA Indoor Court",
+      "source_url": "https://static.wixstatic.com/media/d988c7_41f14820c7444506bb5a2f3a0448c8d0~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/d988c7_41f14820c7444506bb5a2f3a0448c8d0~mv2.jpg",
+      "bytes": 157963
+    },
+    {
+      "ok": true,
+      "category": "sports",
+      "filename": "kba_basketball_action.jpg",
+      "relative_path": "knowledge_repo/images/sports/kba_basketball_action.jpg",
+      "description": "Keystone Basketball Academy Coaching & Game Action",
+      "source_url": "https://static.wixstatic.com/media/d988c7_e8eab3d2a7424657ae99b6547f3063b2~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/d988c7_e8eab3d2a7424657ae99b6547f3063b2~mv2.jpg",
+      "bytes": 316608
+    },
+    {
+      "ok": true,
+      "category": "sports",
+      "filename": "kba_basketball_play_home.png",
+      "relative_path": "knowledge_repo/images/sports/kba_basketball_play_home.png",
+      "description": "Playing Basketball at Keystone International School",
+      "source_url": "https://static.wixstatic.com/media/2139b1_63905504a4914b2da8c727b0ccb65b80~mv2.png/v1/fill/w_1200,h_750,al_c,q_88/2139b1_63905504a4914b2da8c727b0ccb65b80~mv2.png",
+      "bytes": 2227121
+    },
+    {
+      "ok": true,
+      "category": "sports",
+      "filename": "kfa_fifa_turf_field.jpg",
+      "relative_path": "knowledge_repo/images/sports/kfa_fifa_turf_field.jpg",
+      "description": "Keystone Football Academy — 14,000 sq. ft. FIFA Artificial Turf",
+      "source_url": "https://static.wixstatic.com/media/d988c7_5d5621f90a5445e3a77cc70118672915~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/d988c7_5d5621f90a5445e3a77cc70118672915~mv2.jpg",
+      "bytes": 135921
+    },
+    {
+      "ok": true,
+      "category": "sports",
+      "filename": "kfa_football_action.jpg",
+      "relative_path": "knowledge_repo/images/sports/kfa_football_action.jpg",
+      "description": "Keystone Football Academy Training & Match Action",
+      "source_url": "https://static.wixstatic.com/media/d988c7_32fd55a586654f4ca1510934d12e1e1f~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/d988c7_32fd55a586654f4ca1510934d12e1e1f~mv2.jpg",
+      "bytes": 454434
+    },
+    {
+      "ok": true,
+      "category": "sports",
+      "filename": "kfa_football_play_home.jpg",
+      "relative_path": "knowledge_repo/images/sports/kfa_football_play_home.jpg",
+      "description": "Playing Football at Keystone International School",
+      "source_url": "https://static.wixstatic.com/media/2139b1_2adb19bc46524fe19bf23d5eece616a7~mv2.jpg/v1/fill/w_1200,h_750,al_c,q_88/2139b1_2adb19bc46524fe19bf23d5eece616a7~mv2.jpg",
+      "bytes": 225513
+    },
+    {
+      "ok": true,
+      "category": "leadership",
+      "filename": "01_pushkin_reddy_md_chairman.jpg",
+      "relative_path": "knowledge_repo/images/leadership/01_pushkin_reddy_md_chairman.jpg",
+      "description": "Pushkin Reddy — MD and Chairman",
+      "source_url": "https://static.wixstatic.com/media/2139b1_e4a5e1322d7c4c77b5a42ff23b55bd2c~mv2.jpeg/v1/fill/w_500,h_500,al_c,q_88/2139b1_e4a5e1322d7c4c77b5a42ff23b55bd2c~mv2.jpeg",
+      "bytes": 49129
+    },
+    {
+      "ok": true,
+      "category": "leadership",
+      "filename": "02_srilakshmi_reddy_founder_director.jpg",
+      "relative_path": "knowledge_repo/images/leadership/02_srilakshmi_reddy_founder_director.jpg",
+      "description": "Srilakshmi Reddy — Founder and Director",
+      "source_url": "https://static.wixstatic.com/media/2139b1_f997c88949204684848b79fabfe238c2~mv2.jpg/v1/fill/w_500,h_500,al_c,q_88/2139b1_f997c88949204684848b79fabfe238c2~mv2.jpg",
+      "bytes": 44370
+    },
+    {
+      "ok": true,
+      "category": "leadership",
+      "filename": "03_dr_vijayalakshmi_sivalenka_dean.jpg",
+      "relative_path": "knowledge_repo/images/leadership/03_dr_vijayalakshmi_sivalenka_dean.jpg",
+      "description": "Dr. Vijayalakshmi Sivalenka — Dean of Academics",
+      "source_url": "https://static.wixstatic.com/media/3496bb_2e18d3d92b6441e7a12518d00e9367ba~mv2.jpg/v1/fill/w_500,h_500,al_c,q_88/3496bb_2e18d3d92b6441e7a12518d00e9367ba~mv2.jpg",
+      "bytes": 50586
+    },
+    {
+      "ok": true,
+      "category": "leadership",
+      "filename": "04_satyanarayana_reddy_cigo.png",
+      "relative_path": "knowledge_repo/images/leadership/04_satyanarayana_reddy_cigo.png",
+      "description": "Satyanarayana Reddy M — Chief Innovation & Growth Officer",
+      "source_url": "https://static.wixstatic.com/media/3496bb_a4c94c4a6e2948c3beb4605e3b41866e~mv2.png/v1/fill/w_500,h_500,al_c,q_88/3496bb_a4c94c4a6e2948c3beb4605e3b41866e~mv2.png",
+      "bytes": 506365
+    },
+    {
+      "ok": true,
+      "category": "leadership",
+      "filename": "05_ramesh_p_chro_finance.png",
+      "relative_path": "knowledge_repo/images/leadership/05_ramesh_p_chro_finance.png",
+      "description": "Ramesh P — Chief HR Officer & Head of Finance",
+      "source_url": "https://static.wixstatic.com/media/3496bb_e877097d10a54736bbe0602a0cd5dcf2~mv2.png/v1/fill/w_500,h_500,al_c,q_88/3496bb_e877097d10a54736bbe0602a0cd5dcf2~mv2.png",
+      "bytes": 410813
+    },
+    {
+      "ok": true,
+      "category": "leadership",
+      "filename": "06_shri_raja_rajeshwari_eyp_lp.jpg",
+      "relative_path": "knowledge_repo/images/leadership/06_shri_raja_rajeshwari_eyp_lp.jpg",
+      "description": "Shri Raja Rajeshwari Chanda — Head of EYP & LP",
+      "source_url": "https://static.wixstatic.com/media/3496bb_3ef753940e3c45a08e8dab8b1e43fea4~mv2.jpg/v1/fill/w_500,h_500,al_c,q_88/3496bb_3ef753940e3c45a08e8dab8b1e43fea4~mv2.jpg",
+      "bytes": 61438
+    },
+    {
+      "ok": true,
+      "category": "leadership",
+      "filename": "07_jayashree_primary_middle.png",
+      "relative_path": "knowledge_repo/images/leadership/07_jayashree_primary_middle.png",
+      "description": "Jayashree — Head of Primary & Middle School",
+      "source_url": "https://static.wixstatic.com/media/3496bb_ccafafc43a9a4988bab65d3aa30cf60d~mv2.png/v1/fill/w_500,h_500,al_c,q_88/3496bb_ccafafc43a9a4988bab65d3aa30cf60d~mv2.png",
+      "bytes": 499460
+    },
+    {
+      "ok": true,
+      "category": "leadership",
+      "filename": "08_sujo_jacob_senior_school.png",
+      "relative_path": "knowledge_repo/images/leadership/08_sujo_jacob_senior_school.png",
+      "description": "Sujo Jacob — Head of Senior School (KIPP)",
+      "source_url": "https://static.wixstatic.com/media/3496bb_615fc6203f944c2ba33110bb4386c2d8~mv2.png/v1/fill/w_500,h_500,al_c,q_88/3496bb_615fc6203f944c2ba33110bb4386c2d8~mv2.png",
+      "bytes": 464751
+    },
+    {
+      "ok": true,
+      "category": "leadership",
+      "filename": "09_vyshanvi_pd_center.jpg",
+      "relative_path": "knowledge_repo/images/leadership/09_vyshanvi_pd_center.jpg",
+      "description": "Vyshanvi — Head of Professional Development Center",
+      "source_url": "https://static.wixstatic.com/media/3496bb_6ddab5163eaf4894acf39125fbfdc99b~mv2.jpg/v1/fill/w_500,h_500,al_c,q_88/3496bb_6ddab5163eaf4894acf39125fbfdc99b~mv2.jpg",
+      "bytes": 44099
+    },
+    {
+      "ok": true,
+      "category": "leadership",
+      "filename": "10_duhita_atluri_innovation_community.jpg",
+      "relative_path": "knowledge_repo/images/leadership/10_duhita_atluri_innovation_community.jpg",
+      "description": "Duhita Atluri — Innovation & Community",
+      "source_url": "https://static.wixstatic.com/media/3496bb_fcebd0a3d22d48c39b956af9a359058d~mv2.jpeg/v1/fill/w_500,h_500,al_c,q_88/3496bb_fcebd0a3d22d48c39b956af9a359058d~mv2.jpeg",
+      "bytes": 45469
+    },
+    {
+      "ok": true,
+      "category": "leadership",
+      "filename": "11_norman_isaac_kba_director.jpg",
+      "relative_path": "knowledge_repo/images/leadership/11_norman_isaac_kba_director.jpg",
+      "description": "Norman Isaac — KBA Academy Director",
+      "source_url": "https://static.wixstatic.com/media/d988c7_3f8ac1b25c434518b93701c375ee2641~mv2.jpg/v1/fill/w_500,h_500,al_c,q_88/d988c7_3f8ac1b25c434518b93701c375ee2641~mv2.jpg",
+      "bytes": 59327
+    },
+    {
+      "ok": true,
+      "category": "leadership",
+      "filename": "12_ps_santosh_kba_head_coach.jpg",
+      "relative_path": "knowledge_repo/images/leadership/12_ps_santosh_kba_head_coach.jpg",
+      "description": "P. S. Santosh — KBA Head Coach",
+      "source_url": "https://static.wixstatic.com/media/d988c7_c783e874636444438eb26c552662816e~mv2.jpg/v1/fill/w_500,h_500,al_c,q_88/d988c7_c783e874636444438eb26c552662816e~mv2.jpg",
+      "bytes": 60833
+    },
+    {
+      "ok": true,
+      "category": "leadership",
+      "filename": "13_faisal_jabri_kfa_head_coach.jpg",
+      "relative_path": "knowledge_repo/images/leadership/13_faisal_jabri_kfa_head_coach.jpg",
+      "description": "Mr. Faisal Jabri — KFA Head Coach",
+      "source_url": "https://static.wixstatic.com/media/d988c7_bc34fd0a1fd840ecb6d1b9756ccdabb5~mv2.jpeg/v1/fill/w_500,h_500,al_c,q_88/d988c7_bc34fd0a1fd840ecb6d1b9756ccdabb5~mv2.jpeg",
+      "bytes": 40387
+    }
+  ]
+}
